@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frozen Lux - Premium Frozen Foods</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="sparkle">✨</span>
+                <h1>Frozen Lux</h1>
+                <span class="ice">🧊</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" class="cart-btn" onclick="toggleCart()">
+                    🛒 Cart <span class="cart-count" id="cartCount">0</span>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="snowflakes">
+            <div class="snowflake">❄</div>
+            <div class="snowflake">❅</div>
+            <div class="snowflake">❆</div>
+            <div class="snowflake">❄</div>
+            <div class="snowflake">❅</div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h2 class="subtitle">Welcome to Luxury</h2>
+                <h1 class="main-title">Frozen Lux</h1>
+                <p class="hero-desc">Premium frozen delights delivered fresh to your doorstep! ❄️✨</p>
+                <div class="hero-buttons">
+                    <a href="products.html" class="btn btn-primary">Shop Now 🛍️</a>
+                    <a href="about.html" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=500&h=500&fit=crop" alt="Frozen Foods" class="floating">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Frozen Lux? 💝</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">❄️</div>
+                    <h3>Always Fresh</h3>
+                    <p>Premium quality maintained at perfect temperature</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick delivery with Rs. 150 only</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>Luxury Quality</h3>
+                    <p>Premium ingredients in every pack</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Great Prices</h3>
+                    <p>Best value for premium frozen foods</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <div class="container">
+            <h2 class="section-title">Our Bestsellers 🌟</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1619916313768-64f9a1f10095?w=300&h=300&fit=crop" alt="Chicken Cheese Pocket">
+                    <h3>Chicken Cheese Pocket</h3>
+                    <p class="pack">Pack of 6</p>
+                    <a href="products.html" class="btn-small">View Details</a>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=300&h=300&fit=crop" alt="Pizza Pockets">
+                    <h3>Pizza Pockets</h3>
+                    <p class="pack">Pack of 6</p>
+                    <a href="products.html" class="btn-small">View Details</a>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1562059392-096320bccc7e?w=300&h=300&fit=crop" alt="Chicken Popcorn">
+                    <h3>Chicken Popcorn</h3>
+                    <p class="pack">Pack of 6</p>
+                    <a href="products.html" class="btn-small">View Details</a>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="products.html" class="btn btn-primary">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say 💬</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Amazing quality! The chicken cheese pockets are my favorite!"</p>
+                    <h4>- Ayesha Khan</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Fast delivery and excellent packaging. Highly recommended!"</p>
+                    <h4>- Ahmed Ali</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Best frozen food in town! My kids love the nuggets!"</p>
+                    <h4>- Fatima Rizvi</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Frozen Lux ✨</h3>
+                    <p>Premium frozen foods for your luxury lifestyle</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p>📱 03442089665</p>
+                    <p>🚚 Delivery: Rs. 150</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Frozen Lux. All rights reserved. Made with 💝</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Shopping Cart 🛒</h2>
+            <button class="close-cart" onclick="toggleCart()">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty! 🛍️</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Delivery Charges:</span>
+                <span>Rs. 150</span>
+            </div>
+            <div class="cart-total">
+                <strong>Total:</strong>
+                <strong id="cartTotal">Rs. 150</strong>
+            </div>
+            <button class="btn btn-primary checkout-btn" onclick="checkout()">Checkout 💝</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

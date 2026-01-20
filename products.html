@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Frozen Lux</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="sparkle">✨</span>
+                <h1>Frozen Lux</h1>
+                <span class="ice">🧊</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" class="cart-btn" onclick="toggleCart()">
+                    🛒 Cart <span class="cart-count" id="cartCount">0</span>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Premium Products 🍕</h1>
+            <p>Discover our delicious range of frozen delights</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="all-products-grid">
+                <!-- Product 1 -->
+                <div class="product-card-full">
+                    <div class="product-badge">Bestseller 🌟</div>
+                    <img src="hq720.jpg">
+                    <div class="product-info">
+                        <h3>Chicken Cheese Pocket</h3>
+                        <p class="pack-info">Pack of 6</p>
+                        <p class="description">Delicious chicken and cheese filling in crispy pockets</p>
+                        <div class="product-footer">
+                            <button class="btn btn-primary add-to-cart" onclick="addToCart('Chicken Cheese Pocket', 'Pack of 6', 350)">
+                                Add to Cart 🛒
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card-full">
+                    <img src="kk.jpg" alt="Vegetables Pocket">
+                    <div class="product-info">
+                        <h3>Vegetables Pocket</h3>
+                        <p class="pack-info">Pack of 6</p>
+                        <p class="description">Fresh mixed vegetables in crispy golden pockets</p>
+                        <div class="product-footer">
+                            <button class="btn btn-primary add-to-cart" onclick="addToCart('Vegetables Pocket', 'Pack of 6', 280)">
+                                Add to Cart 🛒
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card-full">
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&h=300&fit=crop" alt="Aloo Samosas">
+                    <div class="product-info">
+                        <h3>Aloo Samosas</h3>
+                        <p class="pack-info">Pack of 6</p>
+                        <p class="description">Classic potato samosas with perfect spices</p>
+                        <div class="product-footer">
+                            <button class="btn btn-primary add-to-cart" onclick="addToCart('Aloo Samosas', 'Pack of 6', 250)">
+                                Add to Cart 🛒
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card-full">
+                    <div class="product-badge">Popular 💝</div>
+                    <img src="Chicken-Shahi-Roll-recipe-640x480.jpeg" alt="Chicken Cheese Roll">
+                    <div class="product-info">
+                        <h3>Chicken Cheese Roll</h3>
+                        <p class="pack-info">Pack of 6</p>
+                        <p class="description">Juicy chicken with melted cheese in crispy rolls</p>
+                        <div class="product-footer">
+                            <button class="btn btn-primary add-to-cart" onclick="addToCart('Chicken Cheese Roll', 'Pack of 6', 380)">
+                                Add to Cart 🛒
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card-full">
+                    <img src="6081281-mini-buffalo-chicken-egg-rolls-Chef-John-1x1-1-3ec6b2988d324a4f9b413825e02f1d85.jpg" alt="Aloo Roll">
+                    <div class="product-info">
+                        <h3>Aloo Roll</h3>
+                        <p class="pack-info">Pack of 6</p>
+                        <p class="description">Spicy potato filling wrapped in crispy layers</p>
+                        <div class="product-footer">
+                            <button class="btn btn-primary add-to-cart" onclick="addToCart('Aloo Roll', 'Pack of 6', 270)">
+                                Add to Cart 🛒
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card-full">
+                    <img src="cheese-balls_14570.jpg" alt="Chicken Cheese Balls">
+                    <div class="product-info">
+                        <h3>Chicken Cheese Balls</h3>
+                        <p class="pack-info">Pack of 6</p>
+                        <p class="description">Crispy balls filled with chicken and cheese</p>
+                        <div class="product-footer">
+                            <button class="btn btn-primary add-to-cart" onclick="addToCart('Chicken Cheese Balls', 'Pack of 6', 320)">
+                                Add to Cart 🛒
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card-full">
+                    <div class="product-badge">Hot! 🔥</div>
+                    <img src="maxresdefault.jpg" alt="Pizza Pockets">
+                    <div class="product-info">
+                        <h3>Pizza Pockets</h3>
+                        <p class="pack-info">Pack of 6</p>
+                        <p class="description">Pizza flavor in convenient pocket form</p>
+                        <div class="product-footer">
+                            <button class="btn btn-primary add-to-cart" onclick="addToCart('Pizza Pockets', 'Pack of 6', 360)">
+                                Add to Cart 🛒
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card-full">
+                    <img src="best-twice-cooked-chip-recipe-434891-hero-01-5d90eb5142b042e1b71e2c3bcce9c5c9.jpg" alt="Half Fry Potato Chips">
+                    <div class="product-info">
+                        <h3>Half Fry Potato Chips</h3>
+                        <p class="pack-info">Ready to Fry</p>
+                        <p class="description">Pre-fried potato chips, just fry and enjoy!</p>
+                        <div class="product-footer">
+                            <button class="btn btn-primary add-to-cart" onclick="addToCart('Half Fry Potato Chips', 'Ready to Fry', 200)">
+                                Add to Cart 🛒
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="product-card-full">
+                    <img src="Untitled-design-11.webp" alt="Shami Kabab">
+                    <div class="product-info">
+                        <h3>Shami Kabab</h3>
+                        <p class="pack-info">Pack of 6</p>
+                        <p class="description">Traditional shami kababs with authentic taste</p>
+                        <div class="product-footer">
+                            <button class="btn btn-primary add-to-cart" onclick="addToCart('Shami Kabab', 'Pack of 6', 400)">
+                                Add to Cart 🛒
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 10 -->
+                <div class="product-card-full">
+                    <div class="product-badge">New! ✨</div>
+                    <img src="air-fryer-frozen-chicken-nuggets.jpg" alt="Nuggets">
+                    <div class="product-info">
+                        <h3>Nuggets</h3>
+                        <p class="pack-info">Pack of 6</p>
+                        <p class="description">Crispy golden nuggets, perfect for snacking</p>
+                        <div class="product-footer">
+                            <button class="btn btn-primary add-to-cart" onclick="addToCart('Nuggets', 'Pack of 6', 340)">
+                                Add to Cart 🛒
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 11 -->
+                <div class="product-card-full">
+                    <div class="product-badge">Bestseller 🌟</div>
+                    <img src="Popcorn-chicken_2-close-up.webp" alt="Chicken Popcorn">
+                    <div class="product-info">
+                        <h3>Chicken Popcorn</h3>
+                        <p class="pack-info">Pack of 6</p>
+                        <p class="description">Bite-sized crispy chicken popcorn</p>
+                        <div class="product-footer">
+                            <button class="btn btn-primary add-to-cart" onclick="addToCart('Chicken Popcorn', 'Pack of 6', 330)">
+                                Add to Cart 🛒
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Frozen Lux ✨</h3>
+                    <p>Premium frozen foods for your luxury lifestyle</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p>📱 03442089665</p>
+                    <p>🚚 Delivery: Rs. 150</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Frozen Lux. All rights reserved. Made with 💝</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Shopping Cart 🛒</h2>
+            <button class="close-cart" onclick="toggleCart()">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty! 🛍️</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Delivery Charges:</span>
+                <span>Rs. 150</span>
+            </div>
+            <div class="cart-total">
+                <strong>Total:</strong>
+                <strong id="cartTotal">Rs. 150</strong>
+            </div>
+            <button class="btn btn-primary checkout-btn" onclick="checkout()">Checkout 💝</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
